@@ -1,0 +1,26 @@
+# Go build artifacts
+/bin/
+/dist/
+/vendor/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage reports
+coverage.html
+
+# Project binaries
+context7
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Local environment files
+.env
